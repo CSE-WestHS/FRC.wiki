@@ -57,6 +57,10 @@ Doing a review is an important responsibility.  Things can be missed, code can b
   - Even if it's just to say how impressed you are with the awesome code created by the submitter, say something.
   - Highlight and comment on sections that you want to point out, suggest improvements on, or question.
 
+Clicking on the "Files" tab is where all the action is.  The little blue square on the side is what you use to drag over a section for highlighting and comment.
+<img width="1461" alt="image" src="https://user-images.githubusercontent.com/55799997/164564800-961b109f-7b67-4df1-b80c-0c652ec627a6.png">
+
+
 # Testing
 Prior to merging, your code needs to be tested.  Even if you only made a minor tweak since it was last tested, you need to test it again.
 - Identify your testing plan.  Make sure it encompasses all of the parts that were changed in your PR.
