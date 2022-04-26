@@ -25,7 +25,7 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 
 **method**
 - Methods are how we work with our objects.  It defines a specific action or behavior we want to take.  
-- Having assigned a timer to a variable by itself isn't very useful.  We want to interact with it like we would a stopwatch. Methods are available in the Timer class to start, stop, and read it.  You can read the specific actions and properties of the [`Timer`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Timer.html) class in the documentation.  You can start your specific timer with `m_Timer.start()`, stop with `m_Timer.stop()`, and read from it with `m_Timer.get()`.
+- Having assigned a timer to a variable by itself isn't very useful.  We want to interact with it like we would a stopwatch. Methods are available in the [`Timer`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Timer.html) class to start, stop, and read it (and more, if you're interested).  You can start your specific timer with `m_Timer.start()`, stop with `m_Timer.stop()`, and read from it with `m_Timer.get()`.
 
 **variable**
 - In your computer, all of these objects are stored somewhere in memory.  A variable is just a custom name that makes it easy to point to a specific instance of an object, number, your best friend's birthday, or whatever you want to point to.  Ideally, we want a variable's name to be descriptive.
