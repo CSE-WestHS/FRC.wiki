@@ -7,4 +7,4 @@ WIP
   - Setting up VSCode
   - Setting up GitHub and Git
 - [Using GitHub](https://github.com/CSE-WestHS/FRC/wiki/Using-GitHub)
-- [Programming in Java(https://github.com/CSE-WestHS/FRC/wiki/Programming-in-Java)
+- [Programming in Java](https://github.com/CSE-WestHS/FRC/wiki/Programming-in-Java)
