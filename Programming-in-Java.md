@@ -1,0 +1,50 @@
+# Java Basics
+Like learning any skill, programming comes with a lot of jargon.  Java is an `object-oriented` programming language, wherein we create `classes` of `objects` that contain `methods` and `variables`, then `import` these classes from `packages` in order to make the robot... do stuff.  Plus, there's all that documentation to read.  The goal here is to just give you a brief primer to get started.  Practice helps it make sense.
+
+## Definitions
+**object-oriented programming language** 
+- Typically, this means that everything is an object.  We write classes (objects) to do stuff in our code, importing other objects, and calling methods belonging to those objects.
+
+**object**
+- An object (or a class) holds the basic attributes, behavior or functionality to describe or act upon a thing.  For example, you can define a human as a class of things, and each human has the properties of height, weight, age, etc.  With a human, you might be able to write methods to eat, clip fingernails, or whatever basic actions you might want to attribute to that class of objects.
+- Objects can inherit from other objects -- for example, our [Robot](https://github.com/CSE-WestHS/FRC/blob/main/src/main/java/frc/robot/Robot.java) class extends (or inherits) from the [TimedRobot](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/TimedRobot.html) class provided by WPILib.
+
+**instance**
+- An instance describes a specific example of a class.  Extending the above example, you belong to the class `human` but are a specific `instance` of that class, where you have your own attribute definitions that only apply to you, but otherwise are within the template of the human class (hopefully).  
+- On our robot, we might work with the [`MotorController`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/motorcontrol/MotorController.html) class provided by WPILib, because they've implemented basic behavior that applies to motors we use (setting motor speed, stopping a motor, inverting it, etc).  In order to use it, we set a unique instance of this class for each motor, so they can be referenced individually (we don't want intake motors running if all we need is for the wheels to spin).
+
+**type**
+- When you define something, a `type` or `object` indicates what kind of thing it is.  Java asks that you define the type of a variable, parameters in a method, or the output of a method.  
+- For instance, in defining a variable like `private static Timer m_Timer = new Timer();` 
+  - `private` indicates that this class member variable is not accessible outside of the class, 
+  - `static` means that it is defined at the class level (rather than on a specific-instance of that class),
+  - `Timer` means that this variable should contain an object that belongs to the `Timer` class, 
+  - `m_Timer` is the custom name we gave this variable so we can refer to it elsewhere,
+  - `=` means that we're assigning what's on the right-hand side to the name `m_Timer` on the left-hand side 
+  - `new Timer();` is how we create a specific instance of the `Timer` class to associate to this variable.
+
+**method**
+- Methods are how we work with our objects.  It defines a specific action or behavior we want to take.  
+- Going with the above example, having a timer by itself isn't very useful.  Thinking of it like a stopwatch, we want to be able to do basic things like start it, stop it, and read from it.  You can read the specific actions and properties of the [`Timer`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Timer.html) class in the documentation.  You can start your specific timer with `m_Timer.start()`, stop with `m_Timer.stop()`, and read from it with `m_Timer.get()`.
+
+**variable**
+- In your computer, all of these objects are stored somewhere in memory.  A variable is just a custom name that makes it easy to point to a specific instance of an object, number, your best friend's birthday, or whatever you want to point to.  Ideally, we want a variable's name to be descriptive.
+
+**import**
+- Importing is how we bring classes and their associated methods that were defined in one file (or package) into another.
+
+**package**
+- A package typically describes a collection of related classes.  A common package you'll be working with is [`WPILib`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html) which contains a lot of classes for working with our robot.
+
+
+## Recommended resources
+### Reading materials
+- [TutorialsPoint - Java](https://www.tutorialspoint.com/java/java_overview.htm)
+
+### Videos
+- [Coding with John - Java Beginner](https://www.youtube.com/playlist?list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8)
+  - The whole playlist gives some good insights, but if you just want a brief overview, check out [Learn Java in One Video - 15-minute Crash Course](https://www.youtube.com/watch?v=drQK8ciCAjY&list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8&index=2)
+
+## Java Packages
+- [WPILib Docs](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html)
+- [REVRobotics Docs](https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html)
