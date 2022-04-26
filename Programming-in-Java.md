@@ -46,6 +46,6 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 - [Coding with John - Java Beginner](https://www.youtube.com/playlist?list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8)
   - The whole playlist gives some good insights, but if you just want a brief overview, check out [Learn Java in One Video - 15-minute Crash Course](https://www.youtube.com/watch?v=drQK8ciCAjY&list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8&index=2)
 
-## Java Packages
+# Java Packages
 - [WPILib Docs](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html)
 - [REVRobotics Docs](https://codedocs.revrobotics.com/java/com/revrobotics/package-summary.html)
