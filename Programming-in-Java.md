@@ -7,7 +7,7 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 
 **object**
 - An object (or a class) holds the basic attributes, behavior or functionality to describe or act upon a thing.  For example, you can define a human as a class of things, and each human has the properties of height, weight, age, etc.  With a human, you might be able to write methods to eat, clip fingernails, or whatever basic actions you might want to attribute to that class of objects.
-- Objects can inherit from other objects -- for example, our [Robot](https://github.com/CSE-WestHS/FRC/blob/main/src/main/java/frc/robot/Robot.java) class extends (or inherits) from the [TimedRobot](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/TimedRobot.html) class provided by WPILib.
+- Note: Objects can inherit from (or extend) other objects -- for example, our [Robot](https://github.com/CSE-WestHS/FRC/blob/main/src/main/java/frc/robot/Robot.java) class extends the [TimedRobot](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/TimedRobot.html) class provided by WPILib.  That means functionality is defined in the `TimedRobot` which can also be used by the `Robot` class.
 
 **instance**
 - An instance describes a specific example of a class.  Extending the above example, you belong to the class `human` but are a specific `instance` of that class, where you have your own attribute definitions that only apply to you, but otherwise are within the template of the human class (hopefully).  
