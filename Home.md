@@ -4,14 +4,7 @@ Welcome to the FRC wiki!
   - Documentation
   - Setting up VSCode
   - Setting up GitHub and Git
-- Using GitHub !TODO
-  - Setting up your account
-  - Issues
-  - Feature Branches
-  - Pull Requests (PRs)
-  - Reviews
-  - Testing
-  - Merging to Main
+- [Using GitHub](https://github.com/CSE-WestHS/FRC/wiki/Using-GitHub)
 - Programming in Java !TODO
   - Recommended resources
   - Libraries
