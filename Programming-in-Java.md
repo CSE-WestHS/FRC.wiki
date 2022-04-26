@@ -39,7 +39,8 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 
 ## Recommended resources
 ### Reading materials
-- [TutorialsPoint - Java](https://www.tutorialspoint.com/java/java_overview.htm)
+- [TutorialsPoint - Java](https://www.tutorialspoint.com/java/java_overview.htm) for basic overview
+- [Chief Delphi Forums](https://www.chiefdelphi.com/) for robotics-specific questions and help
 
 ### Videos
 - [Coding with John - Java Beginner](https://www.youtube.com/playlist?list=PLkeaG1zpPTHiMjczpmZ6ALd46VjjiQJ_8)
