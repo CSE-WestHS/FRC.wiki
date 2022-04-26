@@ -15,7 +15,7 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 
 **type**
 - When you define something, a `type` or `object` indicates what kind of thing it is.  Java asks that you define the type of a variable, parameters in a method, or the output of a method.  
-- For instance, in defining a variable like `private static Timer m_Timer = new Timer();` 
+- An example of a typed variable might be `private static Timer m_Timer = new Timer();` 
   - `private` indicates that this class member variable is not accessible outside of the class, 
   - `static` means that it is defined at the class level (rather than on a specific-instance of that class),
   - `Timer` means that this variable should contain an object that belongs to the `Timer` class, 
@@ -25,7 +25,7 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 
 **method**
 - Methods are how we work with our objects.  It defines a specific action or behavior we want to take.  
-- Going with the above example, having a timer by itself isn't very useful.  Thinking of it like a stopwatch, we want to be able to do basic things like start it, stop it, and read from it.  You can read the specific actions and properties of the [`Timer`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Timer.html) class in the documentation.  You can start your specific timer with `m_Timer.start()`, stop with `m_Timer.stop()`, and read from it with `m_Timer.get()`.
+- Having assigned a timer to a variable by itself isn't very useful.  We want to interact with it like a stopwatch. Methods are available in the Timer class to do things like start, stop, and read it.  You can read the specific actions and properties of the [`Timer`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Timer.html) class in the documentation.  You can start your specific timer with `m_Timer.start()`, stop with `m_Timer.stop()`, and read from it with `m_Timer.get()`.
 
 **variable**
 - In your computer, all of these objects are stored somewhere in memory.  A variable is just a custom name that makes it easy to point to a specific instance of an object, number, your best friend's birthday, or whatever you want to point to.  Ideally, we want a variable's name to be descriptive.
