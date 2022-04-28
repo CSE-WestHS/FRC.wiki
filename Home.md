@@ -1,10 +1,7 @@
 Welcome to the FRC wiki!
 
-WIP
+Here, we document basic processes and link to resources used by programmers.
 
-- Getting started with FRC programming !TODO
-  - Documentation
-  - Setting up VSCode
-  - Setting up GitHub and Git
+- [Getting Started with FRC Programming](https://github.com/CSE-WestHS/FRC/wiki/Getting-Started-with-FRC-Programming)
 - [Using GitHub](https://github.com/CSE-WestHS/FRC/wiki/Using-GitHub)
 - [Programming in Java](https://github.com/CSE-WestHS/FRC/wiki/Programming-in-Java)
