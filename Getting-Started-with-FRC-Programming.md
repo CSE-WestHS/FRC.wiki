@@ -10,9 +10,10 @@
   - Installing [3rd party libraries](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html#rd-party-libraries)
   - REV sparkmax [online installation](https://docs.revrobotics.com/sparkmax/software-resources/spark-max-api-information#online-installation)
 
-# Setting up GitHub and Git
+- Log in to [GitHub on VSCode](https://code.visualstudio.com/docs/editor/github)
+  - Install [Git for Windows](https://git-scm.com/downloads) - accept all defaults on the installer
+  - Follow the directions on [GitHub on VSCode](https://code.visualstudio.com/docs/editor/github) to also [clone this repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository), saving a local copy to work on
 
-- Install [Git for Windows](https://git-scm.com/downloads) - accept all defaults on the installer
 
 # Other Tools
 
