@@ -22,7 +22,7 @@
   - [Prep Workstation - Phoenix Specific Docs](https://docs.ctre-phoenix.com/en/stable/ch05_PrepWorkstation.html)
 
 # Debugging
-Note: you must be connected to the robot to debug (networked via ethernet or wifi)
+**Note**: you must be connected to the robot to debug (networked via ethernet or wifi)
 
 Viewing Console Output and Logs
 - Use the [roboRIO console viewer](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/viewing-console-output.html).
