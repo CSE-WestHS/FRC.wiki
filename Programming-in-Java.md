@@ -14,7 +14,7 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 - On our robot, we might work with the [`MotorController`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/motorcontrol/MotorController.html) class provided by WPILib, because they've implemented basic behavior that applies to motors we use (setting motor speed, stopping a motor, inverting it, etc).  In order to use it, we set a unique instance of this class for each motor, so they can be referenced individually (we don't want intake motors running if all we need is for the wheels to spin).
 
 **type**
-- When you define something, a `type` or `object` indicates what kind of thing it is.  Java asks that you define the type of a variable, parameters in a method, or the output of a method.  
+- When you define something like an object, you are defining its `type`, or the "kind" of thing it is.  Java asks that you define types for variable, parameters in a method, and the output of a method.  
 - An example of a typed variable might be `private static Timer m_Timer = new Timer();` 
   - `private` indicates that this class member variable is not accessible outside of the class, 
   - `static` means that it is defined at the class level (rather than on a specific-instance of that class),
