@@ -24,7 +24,7 @@
 # Debugging
 **Note**: you must be connected to the robot to debug (networked via ethernet or wifi)
 
-Viewing Console Output and Logs
+### Viewing Console Output and Logs
 - Use the [roboRIO console viewer](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/viewing-console-output.html).
 - You can alternatively use the RioLog in VSCode by clicking `Ctrl+Shift+P`, then `WPILib: Start RioLog`
 
