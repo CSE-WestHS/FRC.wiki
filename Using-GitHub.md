@@ -21,7 +21,7 @@ There's no standard for naming a new branch, but our recommendation would be the
 
 While working on your branch, you can deploy to the robot and test similar to how you would from main.  
 
-**KEEP CHANGES SMALL!** If it becomes too large, you may need to split your work.
+`**KEEP CHANGES SMALL!** If it becomes too large, you may need to split your work.`
 
 # Pull Requests (PRs)
 When you feel that your code is ready to move from your computer to our stable `main` branch, it should be submitted to GitHub as a "Pull Request".
