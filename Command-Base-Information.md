@@ -49,12 +49,12 @@ Methods the command scheduler uses:
 * `disable()` and 'enable()` - these commands disable and enable the scheduler respectively. While disabled, the `run()` and `schedule()` methods won't work.
 * `onCommandInitialize`, `onCommandExecute`, `onCommandFinish`, and `onCommandInterrupted` - these are all methods that can be used to do something when something related to a command occurs.
 
-##[Other Classes Used in the Command-Based Project](https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html)
+## [Other Classes Used in the Command-Based Project](https://docs.wpilib.org/en/stable/docs/software/commandbased/structuring-command-based-project.html)
 
-###Robot Container
+### Robot Container
 This is the class that will hold all of your subsystems. Here you define your subsystems and commands, bind commands to triggers, etc. This class contains a method called `getAutonomousCommand()`, which you can return a command to have it run during autonomous.
 
-###Constants
+### Constants
 This class is a convenient place to store all variables that can be accessed by the entire robot. This can include but isn't limited to speeds, unit conversion factors, PID gains, and sensor/motor ports.
 
 Note: all constants in this class should be declared as "public static final".
