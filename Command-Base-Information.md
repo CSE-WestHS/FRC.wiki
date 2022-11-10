@@ -75,3 +75,7 @@ Note: all constants in this class should be declared as "public static final".
 [You can see the status of commands and subsystems with smart dashboard](https://docs.wpilib.org/en/stable/docs/software/dashboards/smartdashboard/displaying-status-of-commands-and-subsystems.html)
 
 [You can choose one of the multiple autonomies to run with smart dashboard using command Base](https://docs.wpilib.org/en/stable/docs/software/dashboards/smartdashboard/choosing-an-autonomous-program-from-smartdashboard.html)
+
+#Useful Links
+[how to bind a command to a button](https://docs.wpilib.org/en/stable/docs/software/commandbased/binding-commands-to-triggers.html)
+[Other useful methods for the Command-Based program](https://docs.wpilib.org/en/stable/docs/software/commandbased/convenience-features.html)
