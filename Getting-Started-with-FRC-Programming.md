@@ -20,6 +20,7 @@
 - [FRC Game Tools](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)
 - [Phoenix Installer](https://docs.ctre-phoenix.com/en/stable/ch05_PrepWorkstation.html)
   - [Prep Workstation - Phoenix Specific Docs](https://docs.ctre-phoenix.com/en/stable/ch05_PrepWorkstation.html)
+- [Good programming practices](https://frc-pdr.readthedocs.io/en/latest/index.html)
 
 # Debugging
 **Note**: you must be connected to the robot to debug (networked via ethernet or wifi)
