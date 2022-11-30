@@ -1,0 +1,3 @@
+I found this interesting spread sheet that contains information on over 3000 teams in FRC about software components and what is used. This covers everything from what languages are used, to whether they use smart dashboard, to what motors they use and their power distribution hub. It is crazy. 
+
+This spread sheet can be downloaded at the first website at this link[here](https://www.firstinspires.org/robotics/frc/blog/2022-control-system-reporting-2023-updates-and-beta-testing)
