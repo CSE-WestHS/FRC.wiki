@@ -2,7 +2,7 @@
 Like learning any skill, programming comes with a lot of jargon.  Java is an `object-oriented` programming language, wherein we create `classes` of `objects` that contain `methods` and `variables`, then `import` these classes from `packages` in order to make the robot... do stuff.  Plus, there's all that documentation to read.  The goal here is to just give you a brief primer to get started.  Practice helps it make sense.
 
 
-##Variables
+## Variables
 
 Variables are the back bone of programming in any language, not just Java. They are the pieces of information that we interact with, define, name, and more. To effectively use variables, you need to know what types of variables exist and how to effectively use them. 
 
@@ -10,16 +10,26 @@ Variables are the back bone of programming in any language, not just Java. They 
 You can create a variable in a couple of ways. Each type of variable follows the same structure, where you say what type of variable you want to make and the name of the variable. After that, you can leave it blank or assign the variable a value. A blank variable is just that, blank. If you were to try to interact with a blank variable other than to assign it a value (for example use it in a math equation), then you would get an error. Once you create a variable, you can change it as well. A variable is not locked in to the value you initially assign it (for the most part, there are some exceptions). Also, variables don't have to be assigned an arbitrary value at start or when modified. This means that you can use expressions to create a variable. For example `int number = 12 + 3` is a totally valid way to create a variable. You can even use other variables to define variables.
 
 ### Variable types
-There are five main variable types (also known as primitive data types) used in java. They are
+There are four main variable types (also known as primitive data types) used in java. They are
 * `int` An **int**eger is any whole number, positive or negative. An integer cannot be a fraction or decimal.  Some examples of an integer are `0` `-123456789` `50`, and `1`. An example of creating and declaring an integer would be `int coolNumber = 69`. With this created variable, anytime I wish to use the number 69, I could instead use the variable `coolNumber`.
 
 * `double` A double is like an integer, except it is a decimal number instead of a whole number. Some examples of doubles include `3.1415926535` `4.0` `6.66`. An example of creating and declaring a double would be `double otherCoolNumber = 69.69`. 
 
 **A note on integers and doubles** For the most part, integers and doubles are not very compatible. For example, if you tried to set an integer equal to a double or vice versa, the program would crash.
 
-*`char` A **char**acter is what it sounds like, a single character on a key board. This can be a letter, number, or symbol. You know something is a character when it is between single quotes. Some examples of a character include `'9'`, `'c'` `'H'`, `'}'`, `'!'`, and `' '`. Yes, white space can be a character.
+* `char` A **char**acter is what it sounds like, a single character on a key board. This can be a letter, number, or symbol. You know something is a character when it is between single quotes. Some examples of a character include `'9'`, `'c'` `'H'`, `'}'`, `'!'`, and `' '`. Yes, white space can be a character.
 
-* `boolean` A boolean is a simple true or false statement. It can store 2 values: `true` and `false`
+* `boolean` A boolean is a simple true or false statement. It can store 2 values: `true` and `false`. Remember how I said that variables can be set equal to expressions? This is where booleans shine. For example, you could write `boolean isTrue = true` OR `boolean mightBeTrue = bigNumber > 10`. `bigNumber` is a number that you can assign a value, so when you declare `mightBeTrue` it will be true ONLY IF `bigNumber` is larger than 10. 
+
+### Good Practices with Variables
+
+Variables are a representation of a stored value. This means that any time you use a variable, you actually use the data stored inside the variable. However, naming a variable is extremely important in writing readable code. A meaningful name means everything. For example, if I were to create a variable that stores the value of how many cakes I have baked, a good name for that variable would be `numCakes`. This variable clearly shows the number of cakes I have made, as opposed to a variable name of `a`. "a" doesn't mean much. This may sound silly, but it is very handy to have meaningful names when you work with a lot of variables, which will happen in FRC.
+
+Here are some Good variable naming tips:
+
+* **Have a meaningful name** Like I mentioned before, a good name makes your code easier to read and work with by both you and others
+* **Keep it short** Long variable names make it more difficult to read and make your code more clunky looking. Those extra letters can really add up. If your variables represent long words, using a shortened version of that word works. for example: `verticalSpeed` can be shortened to `vspd` and still conveys the same message
+* **make your names different** When you have several variables with similar names (you can't create two variables that have the exact same name), it can be very confusing to read. It also makes creating accidental bugs much easier to do and much harder to find. for example `variable`, `Variable`, `VaRiBle`, and `var` are too similar to use in the same lines of code. ` 
 ## Vocabulary
 
 **object-oriented programming language** 
