@@ -1,7 +1,27 @@
 # Java Basics
 Like learning any skill, programming comes with a lot of jargon.  Java is an `object-oriented` programming language, wherein we create `classes` of `objects` that contain `methods` and `variables`, then `import` these classes from `packages` in order to make the robot... do stuff.  Plus, there's all that documentation to read.  The goal here is to just give you a brief primer to get started.  Practice helps it make sense.
 
-## Definitions
+
+##Variables
+
+Variables are the back bone of programming in any language, not just Java. They are the pieces of information that we interact with, define, name, and more. To effectively use variables, you need to know what types of variables exist and how to effectively use them. 
+
+### Variable Creation and Declaration
+You can create a variable in a couple of ways. Each type of variable follows the same structure, where you say what type of variable you want to make and the name of the variable. After that, you can leave it blank or assign the variable a value. A blank variable is just that, blank. If you were to try to interact with a blank variable other than to assign it a value (for example use it in a math equation), then you would get an error. Once you create a variable, you can change it as well. A variable is not locked in to the value you initially assign it (for the most part, there are some exceptions). Also, variables don't have to be assigned an arbitrary value at start or when modified. This means that you can use expressions to create a variable. For example `int number = 12 + 3` is a totally valid way to create a variable. You can even use other variables to define variables.
+
+### Variable types
+There are five main variable types (also known as primitive data types) used in java. They are
+* `int` An **int**eger is any whole number, positive or negative. An integer cannot be a fraction or decimal.  Some examples of an integer are `0` `-123456789` `50`, and `1`. An example of creating and declaring an integer would be `int coolNumber = 69`. With this created variable, anytime I wish to use the number 69, I could instead use the variable `coolNumber`.
+
+* `double` A double is like an integer, except it is a decimal number instead of a whole number. Some examples of doubles include `3.1415926535` `4.0` `6.66`. An example of creating and declaring a double would be `double otherCoolNumber = 69.69`. 
+
+**A note on integers and doubles** For the most part, integers and doubles are not very compatible. For example, if you tried to set an integer equal to a double or vice versa, the program would crash.
+
+*`char` A **char**acter is what it sounds like, a single character on a key board. This can be a letter, number, or symbol. You know something is a character when it is between single quotes. Some examples of a character include `'9'`, `'c'` `'H'`, `'}'`, `'!'`, and `' '`. Yes, white space can be a character.
+
+* `boolean` A boolean is a simple true or false statement. It can store 2 values: `true` and `false`
+## Vocabulary
+
 **object-oriented programming language** 
 - Typically, this means that everything is an object.  We write classes (objects) to do stuff in our code, importing other objects, and calling methods belonging to those objects.
 
@@ -36,5 +56,6 @@ Like learning any skill, programming comes with a lot of jargon.  Java is an `ob
 **package**
 - A package typically describes a collection of related classes.  A common package you'll be working with is [`WPILib`](https://first.wpi.edu/wpilib/allwpilib/docs/release/java/edu/wpi/first/wpilibj/package-summary.html) which contains a lot of classes for working with our robot.
 
-
-
+## Additional Resources
+[Good programming practices](https://www.educative.io/blog/coding-best-practices)
+[Additional Information about Java](https://www.geeksforgeeks.org/java-identifiers/?ref=lbp)
