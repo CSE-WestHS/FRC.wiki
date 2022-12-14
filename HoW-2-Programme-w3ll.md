@@ -25,11 +25,70 @@ There are four main variable types (also known as primitive data types) used in 
 
 Variables are a representation of a stored value. This means that any time you use a variable, you actually use the data stored inside the variable. However, naming a variable is extremely important in writing readable code. A meaningful name means everything. For example, if I were to create a variable that stores the value of how many cakes I have baked, a good name for that variable would be `numCakes`. This variable clearly shows the number of cakes I have made, as opposed to a variable name of `a`. "a" doesn't mean much. This may sound silly, but it is very handy to have meaningful names when you work with a lot of variables, which will happen in FRC.
 
+
+
 Here are some Good variable naming tips:
 
 * **Have a meaningful name** Like I mentioned before, a good name makes your code easier to read and work with by both you and others
 * **Keep it short** Long variable names make it more difficult to read and make your code more clunky looking. Those extra letters can really add up. If your variables represent long words, using a shortened version of that word works. for example: `verticalSpeed` can be shortened to `vspd` and still conveys the same message
 * **make your names different** When you have several variables with similar names (you can't create two variables that have the exact same name), it can be very confusing to read. It also makes creating accidental bugs much easier to do and much harder to find. for example `variable`, `Variable`, `VaRiBle`, and `var` are too similar to use in the same lines of code. ` 
+* **USE CAMEL CASE** while not required, camel case is the standard for variable naming among all programmers. camel case is keeping the 1st word in lowercase, but all subsequent words are capitalized: `thisIsCamelCase`. `ThisIsNotCamelCase`. `thisisnteither`. `THISISNTEITHER`. `youGetThePoint`.
+
+## Operations
+### Basics
+Operations are the manipulation of numbers in java. It's your basic addition, subtraction, multiplication, and division. It also includes comparing numbers with greater than, less than, etc. A common method of adding 2 numbers together is by creating a variable that is equal to the 2 numbers you wish to add. for example I could have:
+
+`int num1 = 3;`
+
+`int num2 = 5;`
+
+`int numSum = num1 + num2;`
+
+In this case, numSum would equal 8, or the sum of num1 and num2. This also works for subtraction, multiplication, division, and another operator called modulus. Modulus returns the remainder of 2 numbers divided. 
+for example, using the previous variables
+
+`int numMod = num2 % num1;`
+
+This numMod would be equal to 2, because 3 goes into 5 once, with 2 leftover afterwards. Each operator has its own symbol to be used to use that expression. They are as follows:
+
+* **+** is for addition
+* **-** is for subtraction
+* _*_ is for multiplication
+* **/** is for subtraction
+* **%** is for modulus.
+
+### int vs double
+
+Mixing the addition of doubles and ints is possible, but there are some things you need to know. 1st, adding an int and a double works fine **IF** the variable you are adding it to is a double. If the variable being declared is an int, then any and all decimals will be cut off from the number, so it is always rounded down. Rounding up does not occur in java. This also happens with all other forms of operation. 2nd, when dividing ints, you will get an int. for example `5 / 2` in java equals `2` and not `2.5`. However, if I were to use the expression `5.0 / 2.0`, I would get the value `2.5` because both numbers are doubles. 3rd, if you aren't outputting to a variable and have a mix of ints and doubles, the output will always be a double.
+
+### Shortcuts
+
+Another common method of perfroming operations on numbers (probably even more common) is to set a variable equal to itself plus, minus, times, or divided by another number (modulus isn't often used in this way). This is handy when you don't need the previous value of a variable. As this is quite common, java has provided a shortcut to perform that operation. Here is what I mean take for example the block of code below:
+
+`int num4 = 3;`
+
+`int num5 = 7;`
+
+`num4 = num4 + num5;` 
+
+What this does is 1st initializes both variables, then sets `num4` equal to its previous value (3) plus the value of the other variable (7), giving it the value of 10. If I were to write the 3rd line of code again, I would result in a value of 17. Why is this? This is because after the 3rd line, `num4` is now equal to 10, so when I perform the afformentioned operation, I would take in the value of 10 (what num4 is now), and add `num5` (7) to that number. Now, to the shortcuts. As this previous method of addition is common, a short cut is available. Instead of writing `num4 = num4 + num5`, you can instead write `num4 += 5`.These both do the same thing. This also works for the other operators. And if you want to just increase or decrease a number by 1, you have an even shorter shortcut, ++, and --Here is a list of each operator shortcut.
+
+* += for addition
+* -= for subtraction
+* *= for multiplication
+* /= for division
+* ++ for increments of 1
+* -- for decrements of 1
+
+
+### Other information
+
+You aren't limited to using a single operation in one line of code. It can often be handy to use multiple in one line to streamline it. In addition, parenthesis can also be used to separate operations, just like in normal math (though curly and square brackets will not work for this case). However, using too many operations in your code all at once can make it confusing as to what is happening. 2 or 3 operations is usually perfectly fine, but 10 or 12 unrelated operations can make it difficult to understand the full scope of the operation. For example:
+
+`int compelxNum = 3 + (5 * 8)` is a perfectly fine operation to perform, but `int superComplexNum =  (3 + (5 * 8) - 5 * (12 % (2 + 2)))/ 5 % 8` is way too much to take in for a single variable. In the 2nd case, splitting the operations into multiple lines would be more appropriate. 
+
+##Logic
+
 ## Vocabulary
 
 **object-oriented programming language** 
