@@ -87,7 +87,65 @@ You aren't limited to using a single operation in one line of code. It can often
 
 `int compelxNum = 3 + (5 * 8)` is a perfectly fine operation to perform, but `int superComplexNum =  (3 + (5 * 8) - 5 * (12 % (2 + 2)))/ 5 % 8` is way too much to take in for a single variable. In the 2nd case, splitting the operations into multiple lines would be more appropriate. 
 
-##Logic
+## Logic
+### Basics
+Logic is the other other key part of writing Java programs. It is used to compare variables and make decisions on what code to run based on those comparisons. The most common logic function in Java is the `if` statement. What it does is it checks a "boolean expression" (true or false statement) that you input in the statement, and then runs the code inside the if statement if the comparison is true. Often, a boolean expression can be a comparison of 2 numbers, but it can also be used to compare other types of variables. Here's what an `if` statement looks like in code.
+
+`int num1 = 3;`
+
+`if(num1 == 3){`
+
+`system.out.println("this code is run because num1 is equal to 3");`
+
+`}`
+
+Here is a break down of what happens. 1st, I create an integer, called `num1`. Next, I use an if statement to check if `num1` was equal to the value `3`. If it is then the code within the curly brackets will run. If not, then that code is skipped. notice how I used two equal signs when comparing num1 to num3. This is because using one equal sign is already taken up by declaring variables. If I were to try and use only one equal sign, the program would catch this mistake and crash. That being said, == isn't the only way to compare something. Here is a list of every comparative operator used in java.
+
+* **==** used to check if a value is exactly equal to another value
+*  **>** used to check if a value is greater than another value
+* **>=** used to check if a value is greater than or equal to another value
+* **<** used to check if a value is less than another value
+* **<=** used to check if a value is less than or equal to another value
+* **!=** used to check if a value is not equal to another value
+
+### If else and if else if
+
+If else statements can be expanded upon and made more powerful with the use of else statement. Else statments are fairly simple to understand. An else statement comes directly after an if statement and will run the code in its brackets **if and only if** the if statement returns false (therefore skipping the code in the if statement. Here is what this looks like in code.
+
+`int num1 = 3;`
+
+`if(num1 < 4){`
+
+`system.out.println("num1 is greater than 4");`
+
+`}`
+
+`else {`
+
+`system.out.println("num1 is less than 4");`
+
+`}`
+
+This code creates a num1 variable and sets it equal to 3. It then checks to see if num1 is greater than 4. If it is, the 1st statement is printed. If not, the 2nd statement is printed. If statements can be even further extended with `else if`. This basically means that if the 1st statement returns false, then it will go to the 2nd statement and make a 2nd comparison. You can have as many `else if` statements as you want, plus you can have an `else` statement at the end. Here is what this may look like in code:
+
+`int num1 = 3;`
+
+`if(num1 < 3){`
+
+`system.out.println("num1 is greater than 3");`
+
+`}`
+
+`else if (num1 == 3) {`
+
+`system.out.println("num1 is equal to 3");`
+
+`}`
+`else {`
+
+`system.out.println("num1 is less than 3");`
+
+`}`
 
 ## Vocabulary
 
