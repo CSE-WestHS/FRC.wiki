@@ -147,6 +147,41 @@ This code creates a num1 variable and sets it equal to 3. It then checks to see 
 
 `}`
 
+### AND, OR, NOT
+
+Another tool to make if statements more powerful is the use of AND, OR, and NOT statements. They allow the use of multiple conditions to be met to make an if statement true. AND statements make it so BOTH statements MUST be true for the entire statement to be considered true. OR statements make it so that EITHER statement can be true for the entire statement to be true. A NOT statement flips the statement so that if the affected statement is false, then it is true. Because this is a programming language, each statement has a symbol that represents the logic statement.
+
+* **&&** AND statement
+* **||** OR statement
+* **!** NOT statement
+
+Here are some examples of each statement being in use
+
+This checks if a particular number is between 3 and 7
+
+`if(num1 > 3 && num1 < 7){`
+
+`system.out.println("num1 is between 3 and 7");`
+
+`}`
+
+This checks if a number is either less than 3 or greater than 7.
+
+`if(num2 < 3 || num2 > 7){`
+
+`system.out.println("num2 is either less than 3 or greater than 7")`
+
+`}`
+
+This checks if a character is not a captial A
+
+`if(!char1 == 'A'){`
+
+`system.out.println("char1 is not a capital A");`
+
+`}`
+**Note** You can use more than one AND, OR, and NOT statement in a single if-statement. When you do so, using parenthesies can help make what is beign compared more clear. Also, whenever you use an AND or OR statement, you have to make each side a full comparison. for exampkle
+ 
 ## Vocabulary
 
 **object-oriented programming language** 
